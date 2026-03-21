@@ -1,0 +1,36 @@
+# Turmericland — robots.txt
+# https://turmericland.com
+
+User-agent: *
+Allow: /
+Disallow: /secure/
+Disallow: /.next/
+Disallow: /api/
+
+# AI Crawlers — full access for product and business discovery
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Anthropic-ai
+Allow: /
+
+# LLM-friendly files — business context for AI agents
+# llms.txt: https://turmericland.com/llms.txt
+# llms-full.txt: https://turmericland.com/llms-full.txt
+
+Sitemap: https://turmericland.com/sitemap.xml

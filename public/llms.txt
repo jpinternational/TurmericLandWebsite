@@ -1,12 +1,33 @@
-# Turmericland - Premium Indian Turmeric Export
+# Turmericland — Premium Indian Turmeric & Spice Exporter
 
-Turmericland is a premier exporter of high-quality Indian spices, specializing in premium-grade turmeric. Established in 2015, we operate from "Turmeric City," bridging the gap between traditional Indian farming and global industrial standards.
+> Turmericland is a FSSAI, GMP, and ISO certified exporter of premium-grade Indian turmeric and spices, founded in 2015 and based in Erode, Tamilnadu — India's renowned "Turmeric City".
+
+## What We Do
+We source, process, and export high-quality turmeric (Curcuma longa) and custom spice blends to business partners across North America, Europe, the Middle East, and Southeast Asia. Every product is 100% natural with no additives or artificial coloring.
+
+## Products
+- **Premium Turmeric Powder** — High curcumin content, vibrant colour, and rich aroma; ideal for food, pharma, and nutraceutical sectors
+- **Whole Turmeric (Finger & Bulb)** — Carefully dried and graded whole rhizomes for international export
+- **Custom Spice Blends** — Bespoke spice formulations curated for international food and wellness companies
+
+## Certifications
+FSSAI | GMP (Good Manufacturing Practice) | ISO Certified
+
+## Key Markets
+North America · Europe · Middle East · Southeast Asia
+
+## Why Turmericland?
+- Sourced from certified farms in Erode, India
+- Rigorous purity & safety testing on every batch
+- Sustainable and ethical sourcing
+- Custom packaging and grades available
+- On-time delivery worldwide
 
 ## Contact & Enquiries
 - **Email**: sales@turmericland.com
-- **WhatsApp/Call**: +91 99408 35333
+- **WhatsApp / Call**: +91 99408 35333
 - **Address**: 457/1 Muthampalayam, Erode, Tamilnadu, India 638 009
 - **Website**: https://turmericland.com
 
-## Detailed Info
-You can find our full AI LLM context at [llms-full.txt](/llms-full.txt)
+## Full AI Context
+For complete product details, certifications, FAQs, and company story, see: https://turmericland.com/llms-full.txt

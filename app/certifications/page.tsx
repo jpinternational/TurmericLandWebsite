@@ -89,9 +89,9 @@ const CertificationPage = () => {
     <div className="w-full bg-white py-20">
       {/* Heading Section */}
       <div className="container mx-auto px-6 md:px-12 pt-16">
-        <h1 className="text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
+        <h2 className="text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
           Our Certifications
-        </h1>
+        </h2>
         <p className="text-gray-700 leading-relaxed text-base text-center max-w-3xl mx-auto">
           Our global certifications — FSSAI, GMP, and ISO — reflect our
           commitment to food safety, consistency, and international quality

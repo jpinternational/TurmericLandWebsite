@@ -31,9 +31,9 @@ const AboutPage = () => {
     <div className="about-page w-full mt-12 py-10">
       <div className="container mx-auto px-6 md:px-12 pt-16">
         {/* Heading */}
-        <h1 className="text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
+        <h2 className="text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
           Where Purity Meets Global Quality
-        </h1>
+        </h2>
         <p className="max-w-4xl mx-auto text-center leading-relaxed text-base mt-3 text-gray-700">
           Delivering certified purity and global food safety excellence — every
           product from <span className="font-semibold text-[#442D00]">Turmericland</span> reflects our commitment to
@@ -55,7 +55,7 @@ const AboutPage = () => {
               <div>
                 <Image
                   src="/Images/Quality1.svg"
-                  alt="Verified Sourcing"
+                  alt="Verified sourcing icon — certified farms and trusted suppliers"
                   width={40}
                   height={40}
                   className="w-16 h-16 "
@@ -75,7 +75,7 @@ const AboutPage = () => {
               <div className="">
                 <Image
                   src="/Images/Quality2.svg"
-                  alt="Safety Assured"
+                  alt="Safety assured icon — strict hygiene standards and contamination-free processing"
                   width={40}
                   height={40}
                   className="w-16 h-16 "
@@ -96,7 +96,7 @@ const AboutPage = () => {
               <div>
                 <Image
                   src="/Images/Quality3.svg"
-                  alt="Purity Tested"
+                  alt="Purity tested icon — every batch cleaned, graded, and purity-checked"
                   width={40}
                   height={40}
                   className="w-16 h-16 "
@@ -117,7 +117,7 @@ const AboutPage = () => {
               <div>
                 <Image
                   src="/Images/Quality4.svg"
-                  alt="Export Ready"
+                  alt="Export ready icon — global compliance checks before shipment dispatch"
                   width={40}
                   height={40}
                   className="w-16 h-16"
@@ -138,7 +138,7 @@ const AboutPage = () => {
               <div>
                 <Image
                   src="/Images/Quality5.svg"
-                  alt="Freshness Preserved"
+                  alt="Freshness preserved icon — controlled storage conditions maintaining aroma and texture"
                   width={40}
                   height={40}
                   className="w-16 h-16"
@@ -159,7 +159,7 @@ const AboutPage = () => {
               <div>
                 <Image
                   src="/Images/Quality6.svg"
-                  alt="Consistent Excellence"
+                  alt="Consistent excellence icon — GMP-based quality monitoring in every delivery"
                   width={40}
                   height={40}
                   className="w-16 h-16"

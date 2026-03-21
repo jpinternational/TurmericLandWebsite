@@ -39,9 +39,9 @@ const ContactPage = () => {
     <div className="contact-page w-full mt-12">
       <div className="container mx-auto px-6 md:px-12 py-16">
         {/* Heading */}
-        <h1 className="text-center tracking-tight leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
+        <h2 className="text-center tracking-tight leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
           Contact Us for Product Enquiries
-        </h1>
+        </h2>
         <p className="max-w-2xl mx-auto text-center leading-relaxed text-base mt-3 text-gray-700">
           We’re here to answer your questions and provide the right solutions for your business needs.
         </p>
@@ -60,9 +60,11 @@ const ContactPage = () => {
             <h3 className="text-xl font-medium text-[#1E1E1E] mb-2 primary-font mt-4">
               Physical Address
             </h3>
-            <p className="text-gray-700 text-base leading-relaxed mb-8 max-w-md">
-              457/1 Muthampalayam, Erode, Tamilnadu, India 638 009
-            </p>
+            <address className="not-italic">
+              <p className="text-gray-700 text-base leading-relaxed mb-8 max-w-md">
+                457/1 Muthampalayam, Erode, Tamilnadu, India 638 009
+              </p>
+            </address>
 
             {/* SOCIAL CARDS */}
             <div className="space-y-4 w-full">

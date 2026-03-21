@@ -94,9 +94,9 @@ const ReviewPage = () => {
     <div className="h-auto review-page w-full mt-12 py-10">
       <div className="container mx-auto px-6 md:px-12 pt-16">
         {/* Heading */}
-        <h1 className="text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
+        <h2 className="text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font text-[#442D00]">
           Trusted by Partners Worldwide
-        </h1>
+        </h2>
         <p className="max-w-4xl mx-auto text-center leading-relaxed text-base mt-3 text-gray-700">
           Our commitment to quality and reliability has earned the trust of clients across the globe. Here's what our partners say about working with Turmericland.
         </p>

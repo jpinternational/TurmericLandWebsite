@@ -49,7 +49,7 @@ const HomePage = () => {
           <span>View Our Products</span>
         </motion.button>
         <motion.div variants={itemVariants}>
-          <Image src="/Images/hero-image.png" alt="Hero Image" width={1200} height={800} className="mx-auto mt-12" />
+          <Image src="/Images/hero-image.png" alt="Premium turmeric and spices exported from Erode, India by Turmericland" width={1200} height={800} className="mx-auto mt-12" />
         </motion.div>
       </motion.div>
     </div>

@@ -25,7 +25,7 @@ const QualityPage = () => {
               <li className="flex items-center gap-3  text-base">
                 <Image
                   src="/Images/tick.svg"
-                  alt=""
+                  alt="Checkmark"
                   width={8}
                   height={8}
                   className=" w-7 h-7"
@@ -39,7 +39,7 @@ const QualityPage = () => {
               <li className="flex items-center gap-3">
                 <Image
                   src="/Images/tick.svg"
-                  alt=""
+                  alt="Checkmark"
                   width={8}
                   height={8}
                   className=" w-7 h-7"
@@ -53,7 +53,7 @@ const QualityPage = () => {
               <li className="flex items-center gap-3">
                 <Image
                   src="/Images/tick.svg"
-                  alt=""
+                  alt="Checkmark"
                   width={8}
                   height={8}
                   className=" w-7 h-7"
@@ -66,7 +66,7 @@ const QualityPage = () => {
               <li className="flex items-center gap-3">
                 <Image
                   src="/Images/tick.svg"
-                  alt=""
+                  alt="Checkmark"
                   width={8}
                   height={8}
                   className=" w-7 h-7"
@@ -80,7 +80,7 @@ const QualityPage = () => {
               <li className="flex items-center gap-3">
                 <Image
                   src="/Images/tick.svg"
-                  alt=""
+                  alt="Checkmark"
                   width={8}
                   height={8}
                   className=" w-7 h-7"

@@ -92,7 +92,7 @@ const ProductPage = () => {
   return (
     <div className='product-page w-full py-10'>
       <div className='container mx-auto px-6 md:px-12 pt-16'>
-        <h1 className='text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font'>Our Products</h1>
+        <h2 className='text-center tracking-tighter leading-tight max-w-3xl mx-auto text-4xl md:text-5xl primary-font'>Our Products</h2>
         <p className='max-w-4xl mx-auto text-center leading-loose text-base mt-2'>Pure, authentic turmeric — rich in color, aroma, and natural goodness.</p>
 
         <div className="py-12">
